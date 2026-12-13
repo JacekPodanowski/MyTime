@@ -1,9 +1,11 @@
-# Aplikacja do obserwacji czasu
+# MyTime
 
+Log what you do and see where your days go: activities, a timeline and charts.
+
+```
 docker-compose up --build
+```
 
-docker-compose down
+Open http://localhost:5000. Stop with `docker-compose down`.
 
-Aplikacja działa w przeglądarce na: http://localhost:5000
-
-
+React, Vite, Express, SQLite, Recharts.
